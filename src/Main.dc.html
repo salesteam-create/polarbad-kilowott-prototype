@@ -882,9 +882,7 @@ img{max-width:100%}
   .moments{display:flex !important;flex-wrap:nowrap !important;gap:0 !important;width:max-content !important;overflow:visible !important;padding:8px 0 16px !important;scroll-snap-type:none !important;animation:mGlide 70s linear infinite}
   .moments li,.moments li.m-dup{display:block !important;flex:0 0 clamp(260px,26vw,360px) !important;width:clamp(260px,26vw,360px);margin-right:24px;grid-column:auto !important}
   .moments li .m-img{aspect-ratio:3 / 4 !important}
-  .moments li figure{animation:mFloat 7s ease-in-out infinite}
-  .moments li:nth-child(even) figure{animation-delay:-3.5s}
-  .moments li:nth-child(3n) figure{animation-duration:8.5s}
+  .moments li figure{animation:none !important;transform:none !important}
   .moments-wrap:hover .moments,.moments-wrap:hover .moments li figure{animation-play-state:paused}
 }
 @keyframes mGlide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
