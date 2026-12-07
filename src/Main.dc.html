@@ -872,6 +872,24 @@ img{max-width:100%}
   .moments li:nth-child(4),.moments li:nth-child(5){grid-column:span 3}
   .moments li:nth-child(4) .m-img,.moments li:nth-child(5) .m-img{aspect-ratio:4 / 3}
 }
+
+/* moments: seamless linear glide (tablet & desktop) */
+.m-scroll-hint{display:none !important}
+.m-dup{display:none}
+@media (min-width:721px){
+  .moments-wrap{overflow:hidden !important}
+  .moments-wrap::after{display:none !important}
+  .moments{display:flex !important;flex-wrap:nowrap !important;gap:0 !important;width:max-content !important;overflow:visible !important;padding:8px 0 16px !important;scroll-snap-type:none !important;animation:mGlide 70s linear infinite}
+  .moments li,.moments li.m-dup{display:block !important;flex:0 0 clamp(260px,26vw,360px) !important;width:clamp(260px,26vw,360px);margin-right:24px;grid-column:auto !important}
+  .moments li .m-img{aspect-ratio:3 / 4 !important}
+  .moments li figure{animation:mFloat 7s ease-in-out infinite}
+  .moments li:nth-child(even) figure{animation-delay:-3.5s}
+  .moments li:nth-child(3n) figure{animation-duration:8.5s}
+  .moments-wrap:hover .moments,.moments-wrap:hover .moments li figure{animation-play-state:paused}
+}
+@keyframes mGlide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes mFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion: reduce){.moments,.moments li figure{animation:none !important}.moments-wrap{overflow-x:auto !important}}
 </style>
 </helmet>
 
@@ -1151,6 +1169,12 @@ img{max-width:100%}
     <li><figure><div class="zoom m-img"><img decoding="async" class="ph" src="/_blob/e5174c4218af7955093603db46740944" alt="" loading="lazy" style="object-position: 50% 70%;"></div><figcaption><span class="cap">03</span><span class="disp">Med din partner</span></figcaption></figure></li>
     <li><figure><div class="zoom m-img"><img decoding="async" class="ph" src="/_blob/35ba36e9adcbe7dc72a9eaec2de1b05f" alt="" loading="lazy"></div><figcaption><span class="cap">04</span><span class="disp">Med venner</span></figcaption></figure></li>
     <li><figure><div class="zoom m-img"><img decoding="async" class="ph" src="/_blob/017a5e489bb7542ff9da148f5b78463b" alt="" loading="lazy" style="object-position: 50% 60%;"></div><figcaption><span class="cap">05</span><span class="disp">Med familien</span></figcaption></figure></li>
+  
+    <li class="m-dup" aria-hidden="true"><figure><div class="zoom m-img"><img decoding="async" class="ph" src="/_blob/0f39fee171b313ffe38085305e88f542" alt="" loading="lazy" style="object-position: 50% 35%;"></div><figcaption><span class="cap">01</span><span class="disp">På sommerhytta</span></figcaption></figure></li>
+    <li class="m-dup" aria-hidden="true"><figure><div class="zoom m-img"><img decoding="async" class="ph" src="/_blob/3705e24b62b34cf2c29d6220d68c5a63" alt="" loading="lazy"></div><figcaption><span class="cap">02</span><span class="disp">På fjellet</span></figcaption></figure></li>
+    <li class="m-dup" aria-hidden="true"><figure><div class="zoom m-img"><img decoding="async" class="ph" src="/_blob/e5174c4218af7955093603db46740944" alt="" loading="lazy" style="object-position: 50% 70%;"></div><figcaption><span class="cap">03</span><span class="disp">Med din partner</span></figcaption></figure></li>
+    <li class="m-dup" aria-hidden="true"><figure><div class="zoom m-img"><img decoding="async" class="ph" src="/_blob/35ba36e9adcbe7dc72a9eaec2de1b05f" alt="" loading="lazy"></div><figcaption><span class="cap">04</span><span class="disp">Med venner</span></figcaption></figure></li>
+    <li class="m-dup" aria-hidden="true"><figure><div class="zoom m-img"><img decoding="async" class="ph" src="/_blob/017a5e489bb7542ff9da148f5b78463b" alt="" loading="lazy" style="object-position: 50% 60%;"></div><figcaption><span class="cap">05</span><span class="disp">Med familien</span></figcaption></figure></li>
   </ul>
   </div>
 </section>
