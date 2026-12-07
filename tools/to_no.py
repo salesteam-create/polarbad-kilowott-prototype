@@ -2,6 +2,10 @@ import sys
 src, dst = sys.argv[1], sys.argv[2]
 s = open(src, encoding='utf-8').read()
 R = [
+('Five places to slow down<span class="m-scroll-hint"> · Scroll sideways <span','Fem steder å senke skuldrene<span class="m-scroll-hint"> · Bla sidelengs <span'),
+('alt="Steam rising from a warm hot tub in winter"','alt="Damp stiger fra et varmt massasjebad om vinteren"'),
+('alt="The bright entrance of the Polarbad showroom in Sandnes, with a hot tub in the sunlight"','alt="Den lyse inngangen til Polarbads utstilling i Sandnes, med et massasjebad i sollyset"'),
+
 ("fMsg: 'I would like a price on ' + (x.quoteName || (x.brand === 'Polarbad' ? 'the Polarbad series' : 'the Arctic Spas ' + x.name + ' series'))","fMsg: 'Ønsker pris på ' + (x.quoteName || (x.brand === 'Polarbad' ? 'Polarbad serien' : 'Arctic Spas ' + x.name + '-serien'))"),
 ("name: 'Swim spa Classic', tag: 'Swim spa'","name: 'Motstrøm Classic', tag: 'Motstrømsbasseng'"),
 ("name: 'Swim spa Custom', tag: 'Swim spa'","name: 'Motstrøm Custom', tag: 'Motstrømsbasseng'"),

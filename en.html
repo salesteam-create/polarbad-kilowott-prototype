@@ -849,6 +849,29 @@ img{max-width:100%}
 @media (min-width:721px) and (max-width:900px){.sp.on .sp-tub{left:77% !important;max-width:34% !important;max-height:280px !important}.sp.on .sp-glow{left:77% !important}.sp-open{width:min(50%,380px) !important}}
 
 .manifesto .settle{animation:none !important}
+
+.store-hero-img{object-position:70% 60% !important}
+.store-hero-shade{background:linear-gradient(90deg,rgba(30,36,34,.9) 0%,rgba(30,36,34,.72) 36%,rgba(30,36,34,.15) 68%,rgba(30,36,34,.05) 100%),linear-gradient(0deg,rgba(30,36,34,.6) 0%,rgba(30,36,34,0) 40%) !important}
+/* moments: show every card on smaller screens */
+@media (max-width:1180px){
+  .moments-wrap::after,.moments-wrap .nudge{display:none !important}
+  .moments{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px !important;overflow:visible !important;padding:0 max(24px,4vw) !important;scroll-snap-type:none !important}
+  .moments li{flex:none !important;min-width:0}
+  .m-scroll-hint{display:none}
+}
+@media (max-width:720px){
+  .moments{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px !important;padding:0 18px !important}
+  .moments li:last-child:nth-child(odd){grid-column:1 / -1}
+  .moments li:last-child:nth-child(odd) .m-img{aspect-ratio:16 / 10}
+  .moments figcaption .disp{font-size:16px !important}
+}
+
+@media (min-width:721px) and (max-width:1180px){
+  .moments{grid-template-columns:repeat(6,minmax(0,1fr)) !important}
+  .moments li{grid-column:span 2}
+  .moments li:nth-child(4),.moments li:nth-child(5){grid-column:span 3}
+  .moments li:nth-child(4) .m-img,.moments li:nth-child(5) .m-img{aspect-ratio:4 / 3}
+}
 </style>
 </helmet>
 
@@ -1118,7 +1141,7 @@ img{max-width:100%}
   <div class="wrap rv mf-copy" style="position: relative; display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 30px;">
     <span aria-hidden="true" style="width: 1px; height: 96px; background: var(--gold);"></span>
     <h2 id="moments-h" class="disp" style="margin: 0; font-size: clamp(1.85rem, 3.53vw, 3.36rem); line-height: 1.14; font-weight: 400; color: var(--bone); max-width: 560px;">We don't sell hot tubs. <span style="font-style: italic; color: var(--gold-hi);">We sell the quiet twenty minutes at the end of the day that belong only to you.</span></h2>
-    <span class="cap" style="color: #ebe8e1;">Five places to slow down · Scroll sideways <span class="nudge" aria-hidden="true">→</span></span>
+    <span class="cap" style="color: #ebe8e1;">Five places to slow down<span class="m-scroll-hint"> · Scroll sideways <span class="nudge" aria-hidden="true">→</span></span></span>
   </div>
   </div>
   <div class="moments-wrap">
@@ -1217,7 +1240,7 @@ img{max-width:100%}
     </div>
     <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(30,36,34,.55) 0%, rgba(30,36,34,0) 35%);"></div>
     <span class="cap" style="position: absolute; left: 32px; bottom: 28px; color: #eeebe4;">Riskatun, near Sandnes</span>
-    <div class="story-inset hide-sm"><img decoding="async" class="ph" src="images/2771952e0ec18a444d032ba8b74ce54c.webp" alt="Anne Grethe smiling in her hot tub" loading="lazy"></div>
+    <div class="story-inset hide-sm"><img decoding="async" class="ph" src="images/3430dd99111b05a4e4649c58af0252ea.webp" alt="Steam rising from a warm hot tub in winter" loading="lazy"></div>
   </div>
   <div class="story-copy">
     <span class="kicker rv"><b>04</b>A customer story</span>
@@ -1245,7 +1268,7 @@ img{max-width:100%}
 <!-- 07 Store: the address as a landmark -->
 <section id="store" aria-labelledby="store-h" class="sec" style="background: var(--sand); scroll-margin-top: 90px; overflow: hidden; padding-top: 0;">
   <div class="store-hero on-dark">
-    <img decoding="async" class="ph store-hero-img" src="images/a80518166b5d41898b65c7cc5b65f9a2.webp" alt="Sunlit showroom at Polarbad Sandnes, with hot tubs by the large windows" loading="lazy">
+    <img decoding="async" class="ph store-hero-img" src="images/63511e283f3e8e56a64ed4ddfe6d9cd4.webp" alt="The bright entrance of the Polarbad showroom in Sandnes, with a hot tub in the sunlight" loading="lazy">
     <div class="store-hero-shade" aria-hidden="true"></div>
     <div class="wrap store-hero-in rv">
       <span class="kicker"><b>05</b>The store at Forus<sc-if value="{{showCro}}" hint-placeholder-val="{{ false }}"><span class="cro">A3</span></sc-if></span>
